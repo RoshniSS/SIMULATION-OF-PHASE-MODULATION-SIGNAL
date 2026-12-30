@@ -94,5 +94,7 @@ ylabel("Amplitude");
 <img width="1595" height="1036" alt="image" src="https://github.com/user-attachments/assets/32240dfd-8221-44cf-aea7-af8ef96a0c6e" />
 
 # RESULT
+<img width="1280" height="668" alt="image" src="https://github.com/user-attachments/assets/06a30faa-f1ac-49b2-82f4-754456bcb102" />
+
 <img width="1600" height="486" alt="image" src="https://github.com/user-attachments/assets/6bf255ec-3a12-4d65-b88b-815ec29258f4" />
 
